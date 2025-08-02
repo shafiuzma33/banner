@@ -1,0 +1,56 @@
+html,body{
+    height: 100%;
+    margin: 0;
+    padding: 40;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: white;
+}
+
+.main-image{
+    position: relative;
+    background:url(../images/image.jpg);
+    background-size: cover;
+    height: 600px;
+    overflow: hidden;
+}
+
+.container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color:rgb(75, 174, 51);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.container h1{
+    margin: 0;
+    font-size: 68px;
+}
+
+.container h1 span{
+    border: 6px solid white;
+    padding: 6px 14px;
+    display:inline-block;
+}
+
+.cen{
+    margin: 20px;
+    display: block;
+    font-size: 26px;
+}
+
+.button{
+    color: black;
+    padding: 10px 24px;
+    background: white;
+    text-decoration: none;
+    border-radius: 12px;
+    transform: .6s;
+}
+
+.button:hover{
+    opacity: .6;
+}
